@@ -1,0 +1,9 @@
+BountyScout — Hacksgiving social post drafts (user posts one himself; both ≤280 chars, verified)
+
+Variant 1 (275 chars):
+Built BountyScout for @flydotio Hacksgiving 🦃 — a personal agent living on a Fly Sprite that watches for new bug-bounty programs 24/7: Apify for eyes, Pinecone for memory, rules+LLM for judgment. It only pings me for direct, free-to-enter, cash-paying programs. Code + demo 👇
+
+Variant 2 (273 chars):
+My @flydotio Hacksgiving entry: BountyScout 🕵️ An agent on a Sprite that never sleeps — it scans for new bug bounties (Apify), dedupes them against long-term memory (Pinecone), and alerts me only when a program is direct, free to enter, and pays cash. Runs for cents a day.
+
+Note: append the code/demo links as a reply or replace "Code + demo 👇" with the links if posting a single tweet.

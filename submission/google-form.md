@@ -1,0 +1,19 @@
+# Hacksgiving Google Form — draft answers (BountyScout)
+
+**Project name**
+BountyScout
+
+**Short description (one paragraph)**
+BountyScout is a personal agent that lives on a Fly.io Sprite and keeps watch for new bug-bounty programs for a solo security researcher. On a schedule it pulls fresh program announcements from web/X sources through the Apify connector, checks every one against its long-term memory in Pinecone — exact reposts and reworded reposts are recognised and skipped — scores genuinely new programs against a personal criteria profile (direct submission channel, free to enter, cash/stablecoin rewards, KYC only at payout, testnet available) with explainable deterministic rules plus an optional LLM assist, and produces a daily digest with instant alerts for strong matches. It runs as a boot-started Sprite service, costs cents per day at minimum size, and needs no API keys on the box: the Sprites gateway attaches connector credentials, while a mock mode with bundled sample data lets anyone run the full loop locally with zero setup.
+
+**Sprites connectors used**
+Apify (perception — crawling announcement sources), Pinecone (long-term memory — dedupe / "have I seen this program?"), Ollama (optional — LLM second opinion blended into the deterministic score).
+
+**Code link**
+[PASTE GITHUB REPO LINK]
+
+**Demo link**
+[PASTE DEMO LINK — e.g. the Sprite's public URL or a repo link to demo/demo-output.txt]
+
+**Built during Hacksgiving week (Nov 23–29, 2026)**
+Yes — designed, built, tested and demoed locally during the event week; deployment to the Sprite follows the runbook in DEPLOY.md.

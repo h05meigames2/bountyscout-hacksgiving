@@ -1,0 +1,50 @@
+test_identical_texts_have_cosine_one (test_bountyscout.TestEmbed.test_identical_texts_have_cosine_one) ... ok
+test_unrelated_texts_are_far_apart (test_bountyscout.TestEmbed.test_unrelated_texts_are_far_apart) ... ok
+test_demo_cycle_counts_and_digest (test_bountyscout.TestEndToEndMock.test_demo_cycle_counts_and_digest) ... ok
+test_exact_repost_is_seen (test_bountyscout.TestMemory.test_exact_repost_is_seen) ... ok
+test_new_program_is_unseen (test_bountyscout.TestMemory.test_new_program_is_unseen) ... ok
+test_reworded_repost_is_similar (test_bountyscout.TestMemory.test_reworded_repost_is_similar) ... ok
+test_direct_free_cash_beats_staked_token_bounty (test_bountyscout.TestScoring.test_direct_free_cash_beats_staked_token_bounty) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.036s
+
+OK
+# BountyScout Digest — 2026-11-28
+
+Scanned 8 announcements · 6 new · 2 already in memory · 2 strong matches
+
+## 🚨 Instant alerts (score ≥ 70)
+- **[90] Meridian Protocol launches direct bug bounty — up to $250,000** — meridian-blog
+  https://meridian.example/security/bounty
+  why: large cash prize (up to $250,000); direct submission via security@meridian.example; free to enter; KYC only at payout; testnet/sandbox testing available; scope is spelled out
+- **[80] HarborDEX bug bounty: $40,000 cash pool, direct reports** — harbordex-docs
+  https://harbordex.example/bug-bounty
+  why: solid cash prize (up to $40,000); direct submission via security@harbordex.example; free to enter; KYC only at payout; testnet/sandbox testing available
+
+## All new programs
+- **[90 · STRONG MATCH] Meridian Protocol launches direct bug bounty — up to $250,000** — meridian-blog
+  https://meridian.example/security/bounty
+  + large cash prize (up to $250,000); direct submission via security@meridian.example; free to enter; KYC only at payout; testnet/sandbox testing available; scope is spelled out
+- **[80 · STRONG MATCH] HarborDEX bug bounty: $40,000 cash pool, direct reports** — harbordex-docs
+  https://harbordex.example/bug-bounty
+  + solid cash prize (up to $40,000); direct submission via security@harbordex.example; free to enter; KYC only at payout; testnet/sandbox testing available
+- **[49 · WORTH A LOOK] Loom Finance bug bounty now live on Immunefi — up to $100,000** — immunefi-listing
+  https://immunefi.example/loom
+  + large cash prize (up to $100,000); runs on immunefi (platform, not direct); testnet/sandbox testing available
+- **[47 · WORTH A LOOK] Delta Vaults bug bounty — $10,000 USDC via form** — delta-blog
+  https://deltavaults.example/security
+  + solid cash prize (up to $10,000); free to enter; scope is spelled out
+- **[0 · WEAK] NebulaChain bounty: earn $NEB for finding bugs** — nebula-blog
+  https://nebulachain.example/bounty
+  ⚠ rewards appear to be project tokens, not cash
+  ⚠ entry barrier: 'stake required'
+- **[0 · WEAK] KiteSwap opens bug bounty — rewards in KITE** — kite-blog
+  https://kiteswap.example/bug-bounty
+  ⚠ rewards appear to be project tokens, not cash
+  ⚠ upfront KYC required
+
+## Already in memory (skipped)
+- OrbitLend launches bug bounty — up to $75,000 in USDC — matched "OrbitLend launches bug bounty — up to $75,000 in USDC" (exact, similarity 1.0)
+- OrbitLend launches bug bounty program — up to $75,000 in USDC — matched "OrbitLend launches bug bounty — up to $75,000 in USDC" (similar, similarity 0.978)
+
