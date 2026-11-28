@@ -13,7 +13,7 @@ Apify (perception — crawling announcement sources), Pinecone (long-term memory
 https://github.com/h05meigames2/bountyscout-hacksgiving
 
 **Demo link**
-https://github.com/h05meigames2/bountyscout-hacksgiving/blob/main/demo/demo-output.txt (demo lari lokal mode mock; link Sprite menyusul setelah deploy)
+Live Sprite: https://bountyscout-agent-b63yy.sprites.app — BountyScout runs there as a boot-started service, fully live on both connectors (Apify for perception, Pinecone for memory; no API keys on the box). First live cycle (2026-11-28): crawled Immunefi through the Apify connector, scanned 52 real bug-bounty programs, scored all 52 as new, and committed all 52 to its Pinecone long-term memory. Local zero-setup mock demo: https://github.com/h05meigames2/bountyscout-hacksgiving/blob/main/demo/demo-output.txt
 
 **Built during Hacksgiving week (Nov 23–29, 2026)**
-Yes — designed, built, tested and demoed locally during the event week; deployment to the Sprite follows the runbook in DEPLOY.md.
+Yes — designed, built, tested and demoed locally during the event week, then deployed to the Sprite and switched to live connectors on 2026-11-28 (runbook + deployment record in DEPLOY.md).
