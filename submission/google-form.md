@@ -10,10 +10,10 @@ BountyScout is a personal agent that lives on a Fly.io Sprite and keeps watch fo
 Apify (perception — crawling announcement sources), Pinecone (long-term memory — dedupe / "have I seen this program?"), Ollama (optional — LLM second opinion blended into the deterministic score).
 
 **Code link**
-[PASTE GITHUB REPO LINK]
+https://github.com/h05meigames2/bountyscout-hacksgiving
 
 **Demo link**
-[PASTE DEMO LINK — e.g. the Sprite's public URL or a repo link to demo/demo-output.txt]
+https://github.com/h05meigames2/bountyscout-hacksgiving/blob/main/demo/demo-output.txt (demo lari lokal mode mock; link Sprite menyusul setelah deploy)
 
 **Built during Hacksgiving week (Nov 23–29, 2026)**
 Yes — designed, built, tested and demoed locally during the event week; deployment to the Sprite follows the runbook in DEPLOY.md.
